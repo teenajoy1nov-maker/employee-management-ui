@@ -1,38 +1,115 @@
-.App {
-  text-align: center;
+/* Page */
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Heading */
+
+h2 {
+    font-weight: bold;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Card */
+
+.card {
+    border: none;
+    border-radius: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.card-header {
+    font-size: 18px;
+    font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+.card-body {
+    background: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Form */
+
+.form-control {
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 5px;
+    min-width: 90px;
+}
+
+.btn-warning {
+    color: white;
+}
+
+.btn-danger {
+    color: white;
+}
+
+/* Table */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f2f8ff;
+}
+
+/* Salary Input */
+
+.salary-input {
+    width: 120px;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* Search Box */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+/* Report */
+
+.report-title {
+    font-weight: bold;
+    color: #198754;
+}
+
+/* Responsive */
+
+@media screen and (max-width:768px) {
+
+    .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .salary-input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+
 }
